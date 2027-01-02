@@ -68,8 +68,8 @@ Maintained by [Anton Babenko](https://github.com/antonbabenko), creator of [terr
 
 *Scanners that support multiple IaC frameworks including Terraform.*
 
-* [Drogon](https://github.com/filipi86/drogonsec) ⭐ 226 | 🐛 1 | 🌐 Go | 📅 2026-12-14 - High-performance open-source scanner combining SAST, SCA, secret detection, and IaC analysis for Terraform and other formats, built for CI/CD pipelines.
-* [SonarQube IaC Analysis](https://github.com/SonarSource/sonar-iac) ⭐ 59 | 🐛 7 | 🌐 Java | 📅 2027-01-01 - SonarSource's IaC static analyzer covering Terraform, CloudFormation, Kubernetes, and Docker with security and quality rules.
+* [Drogon](https://github.com/filipi86/drogonsec) ⭐ 225 | 🐛 1 | 🌐 Go | 📅 2026-12-14 - High-performance open-source scanner combining SAST, SCA, secret detection, and IaC analysis for Terraform and other formats, built for CI/CD pipelines.
+* [SonarQube IaC Analysis](https://github.com/SonarSource/sonar-iac) ⭐ 59 | 🐛 7 | 🌐 Java | 📅 2027-01-02 - SonarSource's IaC static analyzer covering Terraform, CloudFormation, Kubernetes, and Docker with security and quality rules.
 * [Checkov](https://www.checkov.io/) - Static analysis tool with 1,000+ built-in policies covering CIS, SOC 2, HIPAA, PCI DSS, and NIST benchmarks for Terraform, CloudFormation, Kubernetes, and more.
 * [Trivy](https://trivy.dev/) - Security scanner for IaC misconfigurations, vulnerabilities, secrets, and licenses with Terraform HCL and plan support (absorbed tfsec).
 * [KICS](https://kics.io/) - Open-source scanner by Checkmarx with 1,900+ queries across Terraform, Ansible, Docker, and Kubernetes.
@@ -80,11 +80,11 @@ Maintained by [Anton Babenko](https://github.com/antonbabenko), creator of [terr
 
 *Scanners focused specifically on Terraform or OpenTofu.*
 
-* [tflint](https://github.com/terraform-linters/tflint) ⭐ 5,878 | 🐛 36 | 🌐 Go | 📅 2027-01-01 - Pluggable Terraform linter with AWS, Azure, and GCP rulesets for detecting errors and enforcing best practices.
+* [tflint](https://github.com/terraform-linters/tflint) ⭐ 5,878 | 🐛 37 | 🌐 Go | 📅 2027-01-01 - Pluggable Terraform linter with AWS, Azure, and GCP rulesets for detecting errors and enforcing best practices.
 * [CloudFormation Guard (cfn-guard)](https://github.com/aws-cloudformation/cloudformation-guard) ⭐ 1,400 | 🐛 36 | 🌐 Rust | 📅 2026-12-21 - Policy-as-code DSL from AWS for writing rules that validate JSON and YAML data, including Terraform plan JSON and HCL configurations.
-* [pike](https://github.com/jamesWoolfenden/pike) ⭐ 941 | 🐛 7 | 🌐 HCL | 📅 2026-12-25 - Scans Terraform and OpenTofu code to calculate the minimum IAM permissions required for deployment across AWS, GCP, and Azure.
+* [pike](https://github.com/jamesWoolfenden/pike) ⭐ 941 | 🐛 7 | 🌐 HCL | 📅 2027-01-01 - Scans Terraform and OpenTofu code to calculate the minimum IAM permissions required for deployment across AWS, GCP, and Azure.
 * [Tirith](https://github.com/StackGuardian/tirith) ⭐ 174 | 🐛 120 | 🌐 Python | 📅 2026-12-28 - Policy framework for Terraform stacks that evaluates infrastructure configurations against compliance policies defined in JSON.
-* [asd-e8-cloud-compliance](https://github.com/MichaelZhuang521/asd-e8-cloud-compliance) ⭐ 101 | 🐛 0 | 🌐 Python | 📅 2027-01-01 - Checks Terraform `.tf` files, plan JSON, and state JSON (or live AWS and Azure accounts) against the Australian ASD Essential Eight and ISM cloud controls, with SARIF output for GitHub code scanning. 🏛️
+* [asd-e8-cloud-compliance](https://github.com/MichaelZhuang521/asd-e8-cloud-compliance) ⭐ 101 | 🐛 0 | 🌐 Python | 📅 2027-01-02 - Checks Terraform `.tf` files, plan JSON, and state JSON (or live AWS and Azure accounts) against the Australian ASD Essential Eight and ISM cloud controls, with SARIF output for GitHub code scanning. 🏛️
 * [terraform-compliance](https://terraform-compliance.com/) - BDD-style testing framework for Terraform using Cucumber syntax to write compliance tests in natural language.
 
 ### Terraform Testing
@@ -147,7 +147,7 @@ Maintained by [Anton Babenko](https://github.com/antonbabenko), creator of [terr
 
 ### Multi-Cloud
 
-* [Prowler](https://github.com/prowler-cloud/prowler) ⭐ 15,572 | 🐛 840 | 🌐 Python | 📅 2027-01-01 - Open-source security assessment tool for AWS, Azure, GCP, and Kubernetes covering CIS, PCI, HIPAA, SOC 2, ISO 27001, and more.
+* [Prowler](https://github.com/prowler-cloud/prowler) ⭐ 15,578 | 🐛 848 | 🌐 Python | 📅 2027-01-01 - Open-source security assessment tool for AWS, Azure, GCP, and Kubernetes covering CIS, PCI, HIPAA, SOC 2, ISO 27001, and more.
 * [Steampipe](https://steampipe.io/) - SQL query engine for live cloud resource data across AWS, Azure, and GCP via plugins. Used as the data layer for Powerpipe compliance benchmarks.
 * [Powerpipe](https://powerpipe.io/) - Benchmark and dashboard runner for compliance controls, using Steampipe as its data source. Runs CIS, SOC 2, HIPAA, PCI, NIST, and FedRAMP benchmarks across AWS, Azure, and GCP.
 * [CloudQuery](https://www.cloudquery.io/) - Open-source cloud asset inventory tool that syncs AWS, Azure, and GCP resources into SQL or Parquet for compliance queries and reporting.
@@ -180,13 +180,13 @@ Maintained by [Anton Babenko](https://github.com/antonbabenko), creator of [terr
 
 ### OSCAL Tooling
 
-* [Compliance Trestle](https://github.com/oscal-compass/compliance-trestle) ⭐ 302 | 🐛 84 | 🌐 Python | 📅 2026-12-29 - SDK and CLI for creating and validating OSCAL documents, part of the OSCAL Compass project.
+* [Compliance Trestle](https://github.com/oscal-compass/compliance-trestle) ⭐ 302 | 🐛 85 | 🌐 Python | 📅 2026-12-29 - SDK and CLI for creating and validating OSCAL documents, part of the OSCAL Compass project.
 * [Lula](https://github.com/defenseunicorns/lula) ⭐ 52 | 🐛 22 | 🌐 TypeScript | 📅 2026-09-24 - Tool for mapping OSCAL component definitions to live infrastructure for continuous compliance validation. 🏛️
 
 ### Evidence Generation
 
 * [Yor](https://github.com/bridgecrewio/yor) ⭐ 930 | 🐛 8 | 🌐 Go | 📅 2026-12-28 - Automated IaC tagging tool that applies Git metadata, trace identifiers, and custom tags to Terraform resources for audit trail and ownership tracking.
-* [oxid](https://github.com/ops0-ai/oxid) ⭐ 90 | 🐛 31 | 🌐 Rust | 📅 2027-01-01 - Terraform and OpenTofu compatible engine that records who or what started each run and the stated reason, keeps state and run history in SQLite or PostgreSQL for read-only SQL queries, and exports run audit events over OpenTelemetry.
+* [oxid](https://github.com/ops0-ai/oxid) ⭐ 90 | 🐛 33 | 🌐 Rust | 📅 2027-01-02 - Terraform and OpenTofu compatible engine that records who or what started each run and the stated reason, keeps state and run history in SQLite or PostgreSQL for read-only SQL queries, and exports run audit events over OpenTelemetry.
 * [mapotf](https://github.com/Azure/mapotf) ⭐ 61 | 🐛 6 | 🌐 Go | 📅 2026-12-11 - Meta-programming tool for Terraform that matches and transforms HCL blocks, letting module authors inject governance patterns such as `ignore_changes` rules and private-endpoint wrappers across existing modules.
 * [Drata](https://drata.com/) - Compliance automation platform with infrastructure evidence collection including Terraform state integration. 💲
 * [RegScale](https://regscale.com/) - Continuous compliance automation platform with OSCAL-native evidence management. 💲
@@ -194,7 +194,7 @@ Maintained by [Anton Babenko](https://github.com/antonbabenko), creator of [terr
 ### Drift Detection
 
 * [cloud-concierge](https://github.com/dragondrop-cloud/cloud-concierge) ⭐ 248 | 🐛 41 | 🌐 Go | 📅 2025-10-19 - Open-source tool that surfaces infrastructure drift, security findings, and cost estimates as pull requests against your Terraform codebase.
-* [DriftHound](https://github.com/treezio/drifthound) ⭐ 85 | 🐛 5 | 🌐 Ruby | 📅 2026-12-28 - Receives Terraform drift reports via API and provides a web dashboard with historical tracking, analytics, and Slack notifications.
+* [DriftHound](https://github.com/treezio/drifthound) ⭐ 85 | 🐛 6 | 🌐 Ruby | 📅 2026-12-28 - Receives Terraform drift reports via API and provides a web dashboard with historical tracking, analytics, and Slack notifications.
 * [tfe-drift](https://github.com/slok/tfe-drift) ⭐ 39 | 🐛 10 | 🌐 Go | 📅 2026-03-30 - Automates drift-detection plans across Terraform Cloud and Terraform Enterprise workspaces with rate limiting, Prometheus metrics, and a ready-to-use GitHub Action.
 * [Digger](https://digger.dev/) - Open-source Terraform CI/CD with drift detection capabilities.
 
@@ -205,7 +205,7 @@ Maintained by [Anton Babenko](https://github.com/antonbabenko), creator of [terr
 ### OPA/Rego Libraries
 
 * [tflint-ruleset-opa](https://github.com/terraform-linters/tflint-ruleset-opa) ⭐ 90 | 🐛 3 | 🌐 Go | 📅 2026-12-28 - TFLint plugin for writing custom compliance rules in Rego, bridging tflint's Terraform-native linting with OPA policy evaluation.
-* [Prancer Compliance Test](https://github.com/prancer-io/prancer-compliance-test) ⭐ 41 | 🐛 8 | 🌐 Open Policy Agent | 📅 2026-03-11 - Rego policy library with a dedicated `terraform/` ruleset for IaC scanning alongside AWS, Azure, GCP, and Kubernetes policies, designed for OPA and the Prancer platform. 💲 🆓
+* [Prancer Compliance Test](https://github.com/prancer-io/prancer-compliance-test) ⭐ 41 | 🐛 4 | 🌐 Open Policy Agent | 📅 2026-03-11 - Rego policy library with a dedicated `terraform/` ruleset for IaC scanning alongside AWS, Azure, GCP, and Kubernetes policies, designed for OPA and the Prancer platform. 💲 🆓
 * [Conftest](https://www.conftest.dev/) - Utility for writing tests against structured configuration data using OPA/Rego, widely used for Terraform plan validation.
 * [Regal](https://www.openpolicyagent.org/projects/regal) - Linter for Rego policies with 50+ built-in rules covering correctness, style, and performance. Catches bugs and anti-patterns before policies reach production.
 
@@ -286,10 +286,10 @@ Maintained by [Anton Babenko](https://github.com/antonbabenko), creator of [terr
 
 ## Related Awesome Lists
 
-* [awesome-tf](https://github.com/shuaibiyy/awesome-tf) ⭐ 6,699 | 🐛 54 | 📅 2026-12-25 - Curated Terraform and OpenTofu resources.
-* [awesome-cloud-security](https://github.com/4ndersonLin/awesome-cloud-security) ⭐ 2,539 | 🐛 49 | 📅 2026-03-17 - Cloud security resources across AWS, Azure, and GCP.
+* [awesome-tf](https://github.com/shuaibiyy/awesome-tf) ⭐ 6,699 | 🐛 57 | 📅 2026-12-25 - Curated Terraform and OpenTofu resources.
+* [awesome-cloud-security](https://github.com/4ndersonLin/awesome-cloud-security) ⭐ 2,540 | 🐛 49 | 📅 2026-03-17 - Cloud security resources across AWS, Azure, and GCP.
 * [awesome-devsecops](https://github.com/JakobTheDev/awesome-devsecops) ⭐ 1,772 | 🐛 73 | 📅 2024-08-02 - DevSecOps tools and resources including IaC security.
-* [awesome-opa](https://github.com/open-policy-agent/awesome-opa) ⭐ 910 | 🐛 6 | 📅 2026-12-08 - Open Policy Agent tools, frameworks, and articles.
+* [awesome-opa](https://github.com/open-policy-agent/awesome-opa) ⭐ 910 | 🐛 8 | 📅 2026-12-08 - Open Policy Agent tools, frameworks, and articles.
 * [awesome-oscal](https://github.com/oscal-club/awesome-oscal) ⭐ 236 | 🐛 9 | 📅 2026-12-25 - OSCAL ecosystem tools and resources.
 
 ## Contributing
@@ -320,4 +320,4 @@ This list is a curation, not a collection. Every entry must clear these gates:
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-02._
